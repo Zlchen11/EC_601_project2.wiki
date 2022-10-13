@@ -1,0 +1,3 @@
+Welcome to the EC_601_project2 wiki!
+
+This project is using the Twitter API to get someone's tweets, then apply Goole NLP sentiment analysis to see if someone's tweets have influence on company' stock. For example, if I get Google's tweets on Twitter and try to analyze that if certain sentiment score affects the stock price of Google.
